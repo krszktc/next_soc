@@ -1,0 +1,126 @@
+{
+  "roundTimestamp": 1761660688107,
+  "test": [],
+  "rounds": [
+    {
+      "id": 1,
+      "score": 1,
+      "isRunning": false
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "title": "Dice",
+      "description": "Amazing dice game",
+      "imageUrl": "https://is5-ssl.mzstatic.com/image/thumb/Purple114/v4/c8/15/14/c8151479-ba4d-6719-5474-8629fab39269/source/512x512bb.jpg",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "title": "Poker",
+      "description": "Great poker game",
+      "imageUrl": "https://t-bull.com/wp-content/uploads/2022/11/Poker-Online-Casino-Star.webp",
+      "isActive": false
+    },
+    {
+      "id": 3,
+      "title": "Black Jack",
+      "description": "Cool black jack game",
+      "imageUrl": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-992652-52.jpg",
+      "isActive": false
+    }
+  ],
+  "users": [
+    {
+      "id": 111,
+      "nick": "tinyMini",
+      "name": "mimi"
+    },
+    {
+      "id": 222,
+      "nick": "sponge_bob",
+      "name": "bob"
+    },
+    {
+      "id": 333,
+      "nick": "beast13",
+      "name": "oli"
+    },
+    {
+      "id": 444,
+      "nick": "king22",
+      "name": "ala"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "type": "deposit",
+      "amount": 500,
+      "from": "SomeBank",
+      "to": "mimi",
+      "recipientId": 111,
+      "timestamp": 1759276800000
+    },
+    {
+      "id": 2,
+      "type": "deposit",
+      "amount": 600,
+      "from": "SomeBank",
+      "to": "bob",
+      "recipientId": 222,
+      "timestamp": 1759276800000
+    },
+    {
+      "id": 3,
+      "type": "deposit",
+      "amount": 700,
+      "from": "SomeBank",
+      "to": "oli",
+      "recipientId": 333,
+      "timestamp": 1759276800000
+    },
+    {
+      "id": 4,
+      "type": "deposit",
+      "amount": 800,
+      "from": "SomeBank",
+      "to": "ala",
+      "recipientId": 444,
+      "timestamp": 1759276800000
+    },
+    {
+      "id": 5,
+      "amount": 100,
+      "type": "bet",
+      "from": "ala",
+      "to": "GAME",
+      "timestamp": 1761660644602,
+      "senderId": 444,
+      "recipientId": 1,
+      "details": "over"
+    },
+    {
+      "id": 6,
+      "amount": 100,
+      "type": "bet",
+      "from": "oli",
+      "to": "GAME",
+      "timestamp": 1761660647538,
+      "senderId": 333,
+      "recipientId": 1,
+      "details": "under"
+    },
+    {
+      "id": 7,
+      "timestamp": 1761660661162,
+      "type": "win",
+      "from": "GAME",
+      "to": "oli",
+      "amount": 200,
+      "senderId": 1,
+      "recipientId": 333
+    }
+  ]
+}
